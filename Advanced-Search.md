@@ -1,0 +1,5 @@
+The advanced search system works similarly to the basic search system. To use the advanced search system, one has to press the "Geavanceerd" button, which opens several more fill-in prompts. The first prompt is the old query one; the second is "Categorie" - here, one can specify a category to look in; the third is "UserId" - one can fill in a number there, and then one could search in the corresponding users questions/answers; the fourth is "Begindatum", here one can fill in a date, and only the posts from after that date will be included; the final is "Einddatum", only posts from before that date will be included.
+
+[[https://github.com/MeirBon/Zoekmachines_Final/blob/master/images/screenshots/advanced-search.png]]
+
+Depending on the input, there will then also be searched - within the fields that are used - for the query. If one uses no fields but the standard query one, the results should be the same as when a normal search for this query is used. Otherwise, it will search within the given constraints.
