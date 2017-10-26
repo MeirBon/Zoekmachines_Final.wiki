@@ -3,3 +3,5 @@ The advanced search system works similarly to the basic search system. To use th
 [[https://github.com/MeirBon/Zoekmachines_Final/blob/master/images/screenshots/advanced-search.png]]
 
 Depending on the input, there will then also be searched - within the fields that are used - for the query. If one uses no fields but the standard query one, the results should be the same as when a normal search for this query is used. Otherwise, it will search within the given constraints.
+
+Out of the advanced search options, faceted search is also achieved as it allows for specific constraints - it makes it possible to search for specific periods, categories and even users. This follows the definition of faceted search.
