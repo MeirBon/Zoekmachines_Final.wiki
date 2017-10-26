@@ -1,0 +1,6 @@
+# Basic Search
+The basic search method uses elasticSearch to function properly. This is an API used to facilitate search queries and get results from it. ElasticSearch is used because any other searching method would make the search too long to be of any real value to the end user. This is because the dataset is simply too large for conventional methods - a simple search query could take hours using conventional means, while with elasticsearch it usually takes less than a second.
+
+To use the basic search, one has to enter a query into the corresponding field. This query is then compared to all asked questions, and the ones that are considered the most similar are then returned - with the most similar one on top and everything that is less similar beneath it - descending in rank. The method used to compare the query to the title and description of the question is the cosine similarity method; it turns each query and document into a vector and through a calculation, it calculates the score of each query/document combination. Then, it ranks them from high to low.
+
+[[docs/screenshots/advanced-search.png]]
