@@ -21,7 +21,8 @@ Press `ctl+c` to exit, or run `docker-compose down`.
 ```
 # Table of Contents
 1.  Introduction
-2.  Squick
+2.  1.  [Explanation of Basic Search](https://github.com/MeirBon/Zoekmachines_Final/wiki/Basic-Search)
+    2.  [Explanation of Advanced Search](https://github.com/MeirBon/Zoekmachines_Final/wiki/Advanced-Search)
 
 # Introduction
 In this project, a system is made that is meant to search through the entire corpus of questions and answers of the web-site "goeievraag.nl". The given corpus consists of 4 different files, which contain information about the answers, the questions, the categories of the questions and the users that manage these questions.
