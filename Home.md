@@ -42,6 +42,3 @@ The provided information about the answers consists of:
 * the amount of thumbs down the answer has,
 * the amount of thumbs up the question has,
 * whether or not the answer was chosen as the best answer to the question.
-
-# Method
-### Basic search page
