@@ -1,7 +1,7 @@
 # Zoekmachines Final Assignment
 - Barry Servaas, 10764321
-- Buck Boon
-- Mèir Noordermeer
+- Buck Boon, 10549110
+- Mèir Noordermeer, 11341335
 
 
 ## Initial Setup
