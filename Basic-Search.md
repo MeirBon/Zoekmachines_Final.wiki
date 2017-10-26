@@ -3,4 +3,10 @@ The basic search method uses elasticSearch to function properly. This is an API 
 
 To use the basic search, one has to enter a query into the corresponding field. This query is then compared to all asked questions, and the ones that are considered the most similar are then returned - with the most similar one on top and everything that is less similar beneath it - descending in rank. The method used to compare the query to the title and description of the question is the cosine similarity method; it turns each query and document into a vector and through a calculation, it calculates the score of each query/document combination. Then, it ranks them from high to low.
 
-[[docs/screenshots/advanced-search.png]]
+[[https://github.com/MeirBon/Zoekmachines_Final/blob/master/images/screenshots/results.png]]
+
+Due to the use of cosine similarity as measure, it does have some issues with longer queries. For example,
+*  "Hoeveel honden bestaan er in de wereld?" has as result, "Hoeveel champagnestreken bestaan er over de hele wereld?"
+*  "Wat is het verschil tussen de eerste en de tweede kamer?" has as result, "Wat is het verschil tussen de eerste en tweede generatie allochtonen op het gebied van hulpverlening?"
+
+Due to the use of cosine similarity as measure, these results are reasonable to expect, but they are obviously not what was requested.
