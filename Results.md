@@ -6,6 +6,8 @@ The results are measured as kappa measures. They are the following:
 *  Query 4 = "waarom wordt de paus niet democratisch verkozen", kappa of query 4 = 0.6
 *  Query 5 = "welk metaal munten", kappa of query 5 = 0.6
 
+![](https://github.com/MeirBon/Zoekmachines_Final/blob/master/images/Graphs/Kappa%20Diagram.jpeg)
+
 The precision of these queries are:
 *  Query 1: judge 1 has 0.1, judge 2 has 0.1, average is 0.1
 *  Query 2: judge 1 has 0.3, judge 2 has 0.4, average is 0.35
@@ -13,3 +15,5 @@ The precision of these queries are:
 *  Query 4: judge 1 has 0, judge 2 has 0.2, average is 0.1
 *  Query 5: judge 1 has 0.1, judge 2 has 0.3, average is 0.2
 *  Overall: judge 1 has 0.18, judge 2 has 0.28, average is 0.23
+
+![](https://github.com/MeirBon/Zoekmachines_Final/blob/master/images/Graphs/Precision%20diagram.jpeg)
