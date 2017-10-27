@@ -3,6 +3,8 @@
 - Buck Boon, 10549110
 - Mèir Noordermeer, 11341335
 
+[Presentation slides](https://prezi.com/view/uHYJ69GWeDDiatb5GyVi/)
+
 
 ## Initial Setup
 #### Run an ElasticSearch instance
